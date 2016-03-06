@@ -39,3 +39,5 @@ Test the standalone LuaJIT interpreter's command line options.
 
 ## bench
 Performance and memory usage benchmarks.
+
+NOTE from Mike Pall: **libs** violates the don't-pluralize-the-names-of-aggregates rule. Also, separating extensions into a different tree seems artificial and hard to do consistently. And it might prove not to be that helpful in the long run. Where do you put a test that needs an extended functionality (like the FFI) to test a core functionality (like the string/number conversions)?
